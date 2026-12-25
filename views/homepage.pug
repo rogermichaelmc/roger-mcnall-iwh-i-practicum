@@ -1,0 +1,22 @@
+doctype html
+html
+    head
+        title= title
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        link(rel="stylesheet", href="/css/style.css")
+    body
+        h1 Goorin Hats
+        p
+            a(href="/update-cobj") Add to this table
+        table
+            thead
+                tr
+                    th Name
+                    th Style
+                    th Color Way
+            tbody
+                each hat in data
+                    tr
+                        td= hat.properties.name
+                        td= hat.properties.style
+                        td= hat.properties.color_way
