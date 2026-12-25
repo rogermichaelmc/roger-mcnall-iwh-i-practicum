@@ -70,3 +70,7 @@ th, td {
 th {
     background-color: #f2bcc4;
 }
+
+.add-link {
+    margin: 1rem;
+}
