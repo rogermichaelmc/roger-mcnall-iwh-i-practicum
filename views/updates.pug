@@ -5,14 +5,15 @@ html
         meta(name="viewport" content="width=device-width, initial-scale=1")
         link(rel="stylesheet", href="/css/style.css")
     body
-        h1 Update Custom Object Form
-        form(action="/update-cobj" method="POST")
-            label(for="name") Name
-            input#name(type="text" name="name" placeholder="Hat name" required)
-            label(for="style") Style
-            input#style(type="text" name="style" placeholder="Trucker, Fedora, Flat Cap" required)
-            label(for="color_way") Color Way
-            input#color_way(type="text" name="color_way" placeholder="Color way" required)
-            input(type="submit" value="Add Goorin Hat")
-        p
-            a(href="/") Return to the homepage
+        .form-wrapper
+            h1 Update Custom Object Form
+            form(action="/update-cobj" method="POST")
+                label(for="name") Name
+                input#name(type="text" name="name" placeholder="Hat name" required)
+                label(for="style") Style
+                input#style(type="text" name="style" placeholder="Trucker, Fedora, Flat Cap" required)
+                label(for="color_way") Color Way
+                input#color_way(type="text" name="color_way" placeholder="Color way" required)
+                input(type="submit" value="Add Goorin Hat")
+            p.add-link
+                a(href="/") Return to the homepage
